@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: javaservice-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: javaservice
+  template:
+    metadata:
+      labels:
+        app: javaservice
+    spec:
+      containers:
+      - name: javaservice
+        image: jdjdjdjdjdjdjd/javaservice:1.0
+        ports:
+        - containerPort: 8080
